@@ -1,0 +1,5 @@
+[
+  { "id": "CG-01", "name": "Maria Ramirez", "relation": "Daughter", "role": "Admin", "initials": "MR" },
+  { "id": "CG-02", "name": "Jose Ramirez", "relation": "Son", "role": "Caregiver", "initials": "JR" },
+  { "id": "CG-03", "name": "Rosa Ortiz", "relation": "Home aide", "role": "Caregiver", "initials": "RO" }
+]

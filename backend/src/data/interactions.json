@@ -1,0 +1,30 @@
+[
+  {
+    "id": "INT-0142",
+    "medA": "MED-03",
+    "medB": "MED-04",
+    "severity": "high",
+    "summary": "Combining an anticoagulant (Warfarin) with an NSAID (Ibuprofen) is associated with increased bleeding risk."
+  },
+  {
+    "id": "INT-0038",
+    "medA": "MED-01",
+    "medB": "MED-02",
+    "severity": "none",
+    "summary": "No known interaction between Lisinopril and Metformin."
+  },
+  {
+    "id": "INT-0071",
+    "medA": "MED-01",
+    "medB": "MED-03",
+    "severity": "none",
+    "summary": "No known interaction between Lisinopril and Warfarin."
+  },
+  {
+    "id": "INT-0099",
+    "medA": "MED-02",
+    "medB": "MED-04",
+    "severity": "moderate",
+    "summary": "Monitor kidney function when combining Metformin with NSAIDs like Ibuprofen."
+  }
+]

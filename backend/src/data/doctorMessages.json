@@ -1,0 +1,11 @@
+{
+  "DOC-KIM": [
+    { "id": "MSG-01", "from": "doctor", "sender": "Dr. Kim's office", "text": "Hi Maria, following up — how has Mrs. Ramirez been tolerating the Warfarin this week?", "time": "Wed, 6:30 PM" },
+    { "id": "MSG-02", "from": "caregiver", "sender": "Maria Ramirez", "text": "She missed her Tuesday evening dose again, third week in a row. Otherwise taking it fine.", "time": "Wed, 7:45 PM" },
+    { "id": "MSG-03", "from": "doctor", "sender": "Dr. Kim's office", "text": "Thanks for flagging the pattern. Let's discuss a reminder plan at the Aug 13 visit. Please also avoid Ibuprofen unless cleared by us, given the interaction risk.", "time": "Wed, 8:02 PM" }
+  ],
+  "DOC-PATEL": [
+    { "id": "MSG-04", "from": "doctor", "sender": "Dr. Patel's office", "text": "Reminder: please log Mrs. Ramirez's blood pressure daily this week before the Sep 2 visit.", "time": "Mon, 9:00 AM" },
+    { "id": "MSG-05", "from": "caregiver", "sender": "Maria Ramirez", "text": "Will do — Rosa is taking readings each morning now.", "time": "Mon, 9:20 AM" }
+  ]
+}

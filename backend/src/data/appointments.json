@@ -1,0 +1,40 @@
+[
+  {
+    "id": "APT-01",
+    "date": "2026-08-13",
+    "time": "10:30 AM",
+    "doctor": "Dr. Kim",
+    "reason": "Cardiology follow-up · Warfarin management review",
+    "location": "Sunrise Medical Center, Room 204",
+    "prep": "Bring current medication list and the last 4 weeks of check-in log. Fasting not required.",
+    "status": "upcoming"
+  },
+  {
+    "id": "APT-02",
+    "date": "2026-09-02",
+    "time": "9:00 AM",
+    "doctor": "Dr. Patel",
+    "reason": "Diabetes and blood pressure check-up",
+    "location": "Sunrise Medical Center, Room 110",
+    "prep": "Log daily blood pressure readings for the week before this visit.",
+    "status": "upcoming"
+  },
+  {
+    "id": "APT-03",
+    "date": "2026-06-21",
+    "time": "11:00 AM",
+    "doctor": "Dr. Patel",
+    "reason": "Quarterly wellness exam",
+    "status": "completed",
+    "notes": "Blood pressure stable at 128/82. A1C slightly elevated at 7.1% — continue Metformin 500mg twice daily, recheck at next visit. No changes to Lisinopril."
+  },
+  {
+    "id": "APT-04",
+    "date": "2026-05-05",
+    "time": "2:00 PM",
+    "doctor": "Dr. Kim",
+    "reason": "Warfarin dosage adjustment",
+    "status": "completed",
+    "notes": "Warfarin adjusted from 2.5mg to 5mg following INR results."
+  }
+]

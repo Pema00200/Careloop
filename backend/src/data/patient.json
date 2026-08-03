@@ -1,0 +1,9 @@
+{
+  "id": "PAT-01",
+  "name": "Elena Ramirez",
+  "age": 78,
+  "doctors": [
+    { "id": "DOC-PATEL", "name": "Dr. Patel", "specialty": "Primary care" },
+    { "id": "DOC-KIM", "name": "Dr. Kim", "specialty": "Cardiology" }
+  ]
+}

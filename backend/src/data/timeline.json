@@ -1,0 +1,9 @@
+[
+  { "id": "TL-01", "actor": "Rosa Ortiz", "action": "confirmed Warfarin dosage after OCR low-confidence flag.", "time": "Mon, 11:00 AM" },
+  { "id": "TL-02", "actor": "Jose Ramirez", "action": "uploaded a new pharmacy printout for OCR intake.", "time": "Mon, 6:40 PM" },
+  { "id": "TL-03", "actor": "Maria Ramirez", "action": "logged MED-03 evening dose as missed.", "time": "Tue, 9:12 PM" },
+  { "id": "TL-04", "actor": "Maria Ramirez", "action": "marked MED-01 and MED-02 morning doses as taken.", "time": "Wed, 8:05 AM" },
+  { "id": "TL-05", "actor": "Rosa Ortiz", "action": "marked MED-02 (1:00 PM) as taken.", "time": "Wed, 1:04 PM" },
+  { "id": "TL-06", "actor": "Maria Ramirez", "action": "messaged Dr. Kim's office about the missed Tuesday dose pattern.", "time": "Wed, 7:45 PM" },
+  { "id": "TL-07", "actor": "Jose Ramirez", "action": "confirmed the Aug 13 cardiology appointment.", "time": "Sun, 4:20 PM" }
+]
